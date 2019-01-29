@@ -1,9 +1,16 @@
+##  1.1 identify client's objectives
+### Pepare a list of design objectives
 |sno|objectives|
 |---|----------|
 |1|number of  tones|
 |2|portable|
 |3|user friendly|
 |4|cost effective|
+
+
+## 1.2Prioritize the ientified design objectives
+
+prioritize among various objectives is set throught a technique called Pair-wise Comparison Chart
 
 
 |Objectives|numberoftonees|portable|user friendly|cost effective|score|
