@@ -22,7 +22,7 @@ prioritize among various objectives is set throught a technique called Pair-wise
 
 ### Problem definition version 1.1
 
-Design a machine that aims to play multiple music played by an instruments which is user friendly,portable & cost effective.
+Design a machine that aims to play multiple music  by an instruments which is user friendly,portable & cost effective.
  
 
 
