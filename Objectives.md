@@ -18,7 +18,7 @@ prioritize among various objectives is set throught a technique called Pair-wise
 |number of tones|****|1|1|1|3|
 |portable|0|****|0|1|1|
 |user friendly |0|1|****|1|2|
-|cost effective|0|1|****|0|1|
+|cost effective|0|1|0|****|1|
 
 ### Problem definition version 1.1
 
