@@ -7,3 +7,5 @@ This drumming robot consists of two drumsticks controlled by an Arduino, and all
 ![](https://i0.wp.com/makezine.com/wp-content/uploads/2016/04/MIDIdrumbot.png?ssl=1)
 
 ### This bot is made of solenoid and midi widget it has 12 high notes .midi signal can control solenoid ,relays can be used and electropnematic devices,motors (stepper and ordinary) soleniod strikes the drum and the solenoid used in this are hit and push and this connect midi widget with rca plaugs sockets,and cable. the audio also can be included by software which has digital audio workstation.
+
+https://makezine.com/projects/midi-drum-bot/
