@@ -2,8 +2,8 @@
 ### Pepare a list of design objectives
 |sno|objectives|
 |---|----------|
-|1|number of  tones|
-|2|portable|
+|1|should play more then one number of  tones|
+|2| The bot should be portable|
 |3|user friendly|
 |4|cost effective|
 
