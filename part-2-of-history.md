@@ -1,3 +1,7 @@
-# 3.BOT WHICH CAN PLAY MUSIC WITHOUT MOVING FINGERS
-![](https://static01.nyt.com/images/2019/01/22/science/20TB-PIANOBOT/20TB-PIANOBOT-articleLarge.jpg?quality=75&auto=webp&disable=upscale)
-### This robot hands are equipped with controllers that move each finger individually, resulting in a huge complex network of circuits and motors mimicking muscles.  Instead, Hughes’ group designed their robot to operate through “passive dynamics”—only the motorized wrist moves while the fingers remain stationary.  They used 3D printing technology to give the robot hand human like features, namely bones, ligaments, and joints with specific levels of stiffness.  Recreating this mechanical  properties of the human hand made the robot hand dexterous enough to play the piano in a variety of styles without moving its fingers. And was the task for engineers to complete this  For example, it was able to play both short, detached notes (staccato) and continuous, sliding notes (glissando), depending on how it was placed on the piano this robot is the latest version of musician robot.
+# 3.PONY TRAPS DRUM MACHINE:
+### ![](https://i0.wp.com/makezine.com/wp-content/uploads/2015/06/Intro_1_PonytrapDrumRobot.jpg?resize=620%2C465&ssl=1)
+
+This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino.   operating of  the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off ie.controlled by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts.  For demonstration  any drum is suitable. which gives excellent output.
+
+# MIDI-CONTROLLED PRECUSSION BOT:
+![](https://i0.wp.com/makezine.com/wp-content/uploads/2016/04/MIDIdrumbot.png?ssl=1)
