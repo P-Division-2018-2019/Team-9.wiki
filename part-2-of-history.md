@@ -1,4 +1,4 @@
-# 3.PONY TRAPS DRUM MACHINE:
+# 2.PONY TRAPS DRUM MACHINE:
 ### ![](https://i0.wp.com/makezine.com/wp-content/uploads/2015/06/Intro_1_PonytrapDrumRobot.jpg?resize=620%2C465&ssl=1)
 
 This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino.   operating of  the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off ie.controlled by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts.  For demonstration  any drum is suitable. which gives excellent output.
