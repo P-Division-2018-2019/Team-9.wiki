@@ -3,7 +3,7 @@
 |Q.No|Questions|Answers|
 |----|---------|-------|
 |1|What is the size of the musician bot?|3feet|
-|2|What is the budget?|3000 rs|
+|2|What is the budget?|3000 Rs|
 |3|What should be the weight of the musician bot?|5kg|
 |4|How many instruments should the musician bot play?|1|
 |5|Which instrument should the musician bot play?|drum|
