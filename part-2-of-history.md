@@ -12,13 +12,13 @@ https://makezine.com/projects/midi-drum-bot/
 
 ### REFERENCE:
 1.HALIE ROBOTICS INFORMATION RETRIEVED FROM 👍 
-working video:https://www.youtube.com/watch?v=veQS6tsogAA
-information from:   http://cdm.link/2005/12/robot-drummer-responds-to-human-playing-how-they-did-it/
+ working video:https://www.youtube.com/watch?v=veQS6tsogAA
+ information from:   http://cdm.link/2005/12/robot-drummer-responds-to-human-playing-how-they-did-it/
 2.PONY TRUMP MACHINE INFORMATION IS TAKEN FROM:
-working video :https://youtu.be/ST1FOz3qKdg(you tube)
-information from:https://makezine.com/projects/make-robotic-drum-using-arduino-uno/
+ working video :https://youtu.be/ST1FOz3qKdg(you tube)
+ information from:https://makezine.com/projects/make-robotic-drum-using-arduino-uno/
 3.MIDI CONTROLLED PERCUSSION BOT 
-WORKING VIDEO:https://1abxf1rh6g01lhm2riyrt55k-wpengine.netdna-ssl.com/wp-content/uploads/2016/04/song-sync-2.mp4?_=1
-information :https://makezine.com/projects/midi-drum-bot/
+ WORKING VIDEO:https://1abxf1rh6g01lhm2riyrt55k-wpengine.netdna-ssl.com/wp-content/uploads/2016/04/song-sync-2.mp4?_=1
+ information :https://makezine.com/projects/midi-drum-bot/
 
 
