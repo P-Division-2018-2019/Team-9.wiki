@@ -5,7 +5,7 @@
 |sl.no|roles|
 |----|---------------|
 |1|NEED STATMENT:MUSCIAN ROBOT.|
-|2|DESIGNERS:Apeksha,nikhil,poorvi,gurukiran shastri.|
+|2|DESIGNERS:Apeksha,nikhil,poorvi,gurukiran .|
 |3|CLIENTS:preethi baligar madam.|
 
 # 1.3.Questions asked to client/ users for arriving at Objectives,Functions and Constraints
