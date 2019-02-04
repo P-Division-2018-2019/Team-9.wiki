@@ -6,9 +6,9 @@
 |mini plastic gearmotor D-shaft output|Musical instrument digital interface(MIDI).|
 |Lipo Bttery|Bluetoothmate silver.|
 |Switch | Diffused RGB LED.|
-|Nuts and Bolts|16mm Speaker.|
+|Nuts and Bolts|microphone|
 |schottky diode | Heat shrink(To cover shoulder joints in assembly of speaker).|
 |Print circuit Board|Pressure sensors|
 |Servo motor|Telo USB boards|
-|stepper motor|Microphones|
+|stepper motor||
 |Metal joints|
