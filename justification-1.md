@@ -1,6 +1,6 @@
-|--|objective|score given|justification|
+|Design Idea no.|Objective|Score given|Justification|
 |--|--|--|--|
-|--|multi tone|--|--|
-|--|portable|--|--|
-|--|user friendely|--|--|
-|--|cost effective|--|--|
+||multi tone|--|--|
+|1|portable|--|--|
+||user friendely|--|--|
+||cost effective|--|--|
