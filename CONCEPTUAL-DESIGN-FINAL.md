@@ -1,6 +1,8 @@
 |INPUTS|OUTPUTS|
 |--------|-------|
 |Enter tune|Play tune|
+|Power supply|noise|
+||Heat|
 # BLACK BOX
 ![](https://user-images.githubusercontent.com/46953970/52685864-55466f00-2f71-11e9-9312-98d6358f511b.JPG)
 ## TASK 2.3 FUNCTIONS
