@@ -1,1 +1,14 @@
-K
+|INPUTS|OUTPUTS|
+|--------|-------|
+|Enter tune|Play tune|
+# BLACK BOX
+![](https://user-images.githubusercontent.com/46953970/52685864-55466f00-2f71-11e9-9312-98d6358f511b.JPG)
+## TASK 2.3 FUNCTIONS
+|LIST OF FUNCTIONS|
+|-----------------|
+|movement of arms|
+|gripping of drumsticks|
+|user selection|
+
+# MORPHOLOGICAL CHART
+![](https://user-images.githubusercontent.com/46952530/52624950-eff17000-2ed5-11e9-8007-0c7a1cae8651.JPG)
