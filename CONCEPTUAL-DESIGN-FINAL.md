@@ -31,3 +31,6 @@
 
 # CONCEPT 2
 ![](https://user-images.githubusercontent.com/46952122/52990144-c8962800-342c-11e9-9f49-a47b5f39ecc3.jpg)
+
+# CONCEPT 3
+![](https://user-images.githubusercontent.com/46952530/52990691-7571a480-342f-11e9-9d01-bc96a413af5c.jpg)
