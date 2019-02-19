@@ -24,9 +24,13 @@
 
 
 
- COMPONENT HIERARCHY
+
+
+# CLUSTERING OF SUB FUNCTIONS AND FUNCTIONS IN TO SUB SYSTEM IN GLASS BOX
+
+![](https://user-images.githubusercontent.com/46952122/52992639-5a0a9780-3437-11e9-88dd-f91d874defa1.JPG)
+
+# COMPONENT HIERARCHY
 ![](https://user-images.githubusercontent.com/46953970/52989175-3c820180-3428-11e9-9d4f-15314be9df47.JPG)
 
-# concept 1
 
-![](https://user-images.githubusercontent.com/46953970/52989915-9afcaf00-342b-11e9-84ae-15a92b4d1bf2.jpg)
