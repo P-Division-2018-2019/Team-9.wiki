@@ -22,3 +22,9 @@
 
 # GLASS BOX
 ![](https://user-images.githubusercontent.com/46953970/52698572-be41dd00-2f99-11e9-8590-66a4611ba1e1.JPG)
+
+# CONCEPTUAL DESIGNS
+
+# concept 1
+
+![](https://user-images.githubusercontent.com/46953970/52989915-9afcaf00-342b-11e9-84ae-15a92b4d1bf2.jpg)
