@@ -28,3 +28,6 @@
 # concept 1
 
 ![](https://user-images.githubusercontent.com/46953970/52989915-9afcaf00-342b-11e9-84ae-15a92b4d1bf2.jpg)
+
+# CONCEPT 2
+![](https://user-images.githubusercontent.com/46952122/52990144-c8962800-342c-11e9-9f49-a47b5f39ecc3.jpg)
