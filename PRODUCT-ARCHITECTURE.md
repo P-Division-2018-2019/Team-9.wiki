@@ -6,7 +6,7 @@
 |User-friendly|6|
 |Cost effective|5|
 
-# PUGH Chart
+ ## PUGH Chart
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
@@ -18,7 +18,15 @@
 |- Score||0|0|5|17|
 |Total||24|0|2|-17|
 
-Justification of PUGH chart
+## Justification of PUGH chart
+
+|Design Idea no|objective|Score given|Justification|
+|--------------|---------|-----------|--------------|
+|1|multitone|0|This parameter remains same as that of datum because both of them have same program.|
+||Portable|14|It is more portable compared to datum because of its less weight & it ocuupies less space.|
+||User-friendly|0|it is same as the datum 
+||Cost effective|10|It costs less than datum because it uses less electronic & mechanical parts|
+
 
 
 # Selected Design
