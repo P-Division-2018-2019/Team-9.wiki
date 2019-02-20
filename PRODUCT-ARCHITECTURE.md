@@ -66,4 +66,5 @@
 |1|User-Selection|
 |2|Gripping|
 |3|Movement of arms|
-
+ # SUB SYSTEM INTERACTION
+![](https://user-images.githubusercontent.com/46952530/53113063-b02a2880-3566-11e9-9fe0-43b85389ab39.JPG)
