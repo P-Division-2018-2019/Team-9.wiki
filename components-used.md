@@ -8,7 +8,7 @@
 |Switch | Diffused RGB LED.|
 |Nuts and Bolts|microphone|
 |schottky diode | Heat shrink(To cover shoulder joints in assembly of speaker).|
-|Print circuit Board|Pressure sensors|
+|Print circuit Board|L298 drive|
 |Servo motor|Telo USB boards|
-|stepper motor||
+|DC MOTOR|
 |Metal joints|
