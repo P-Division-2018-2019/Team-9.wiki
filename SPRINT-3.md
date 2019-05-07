@@ -1,7 +1,13 @@
 # SUBSYSTEM 3: MOVEMENT 
-1.drilling of drumsticks
-2.Connecting of drumsticks to frame
-3.Electronic components connection for movement of sticks
+<p>1.Drilling of drumsticks 
+<p>2.Connecting of drumsticks to shaft of dc motor
+<p>3.Electronic components connection for movement of sticks
 
 # BUILT MODEL
+![](https://user-images.githubusercontent.com/46953970/57317637-31309f00-7116-11e9-80e9-b4118b43a124.jpg)
+
+# PROGRAM
+
+
+
 
