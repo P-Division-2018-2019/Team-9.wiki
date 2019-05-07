@@ -1,6 +1,0 @@
-|Design Idea no|objective|Score given|Justification|
-|--------------|---------|-----------|--------------|
-|1|multitone|0|This parameter remains same as that of datum because both of them have same program.|
-||Portable|14|It is more portable compared to datum because of its less weight & it ocuupies less space.|
-||User-friendly|0|it is same as the datum 
-||Cost effective|10|It costs less than datum because it uses less electronic & mechanical parts|
