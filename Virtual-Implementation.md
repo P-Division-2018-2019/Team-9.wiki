@@ -23,6 +23,7 @@
 ## 3D Model:-
 
 # Flowchart:-
+![](https://user-images.githubusercontent.com/46952122/57344356-90b59b80-7164-11e9-8ef4-d36c0406be5c.JPG)
 
 # Circuit diagram:-
 ![](https://user-images.githubusercontent.com/46952122/57343473-27805900-7161-11e9-9928-2fbf6562a0d8.JPG)
