@@ -13,6 +13,9 @@
 |user selection|
 
 # MORPHOLOGICAL CHART
+|Functions|Means 1|Means 2|Means 3|Means 4|Means 5|
+|---------|-------|-------|-------|-------|-------|
+|Movement of arms|Stepper Motor|DC Motor|Servo Motor|
 
 ![](https://user-images.githubusercontent.com/46952530/52624950-eff17000-2ed5-11e9-8007-0c7a1cae8651.JPG)
 
