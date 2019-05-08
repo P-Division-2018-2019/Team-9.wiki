@@ -3,6 +3,7 @@
 
 
 # Flow Chart of the Entire System :-
+![](https://user-images.githubusercontent.com/46952122/57344356-90b59b80-7164-11e9-8ef4-d36c0406be5c.JPG)
 
 
 # Circuit of the Entire System :-
