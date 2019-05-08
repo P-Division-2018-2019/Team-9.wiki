@@ -22,8 +22,21 @@
 # Subsystem 3:- Movement
 ## 3D Model:-
 
+# Flowchart:-
+
+# Circuit diagram:-
+
 ## Bill of material:-
 
 |Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|
-|1|
+|1|sheets|acrylic||2|cutting|
+|2|Nuts & Bolts|iron||8|---|
+|3|DC motor|---|100 rpm|2|---|
+|4|Adapter|---|12 V|1|---|
+|5|Driver|---|L298|1|---|
+|6|Breadboard|---|---|1|---|
+|7|arduino|---|Mega 2560|1|---|
+
+
+
