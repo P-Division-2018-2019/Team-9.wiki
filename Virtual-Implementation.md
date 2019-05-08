@@ -1,7 +1,6 @@
 # Subsystem 1:- Frame
 ## 3D Model:-
-![](https://user-images.githubusercontent.com/46952122/57347267-4dacf580-716f-11e9-853c-708b38eb5d2f.JPG)
-
+![](https://user-images.githubusercontent.com/46952122/57347888-95cd1780-7171-11e9-913d-9183e22873e0.jpg)
 ## Bill of material:-
 
 |Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
