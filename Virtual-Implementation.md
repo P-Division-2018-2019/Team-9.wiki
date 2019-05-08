@@ -10,7 +10,7 @@
 |3|Nuts & Bolts|iron||12|---|
 
 # Subsystem 2:- Base
-## 3D Model:-
+
 
 ## Bill of material:-
 
@@ -20,7 +20,7 @@
 |2|Nails|iron||8|---|
 
 # Subsystem 3:- Movement
-## 3D Model:-
+
 
 # Flowchart:-
 ![](https://user-images.githubusercontent.com/46952122/57344356-90b59b80-7164-11e9-8ef4-d36c0406be5c.JPG)
