@@ -15,4 +15,5 @@
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|
 |1|Pipes|Aluminium||2|Cutting|
 |2|Sheets|Acrylic||4|Cutting|
-|3|Nuts & Bolts|iron||12|---|
+|3|Nuts & Bolts|iron||20|---|
+|4|plank|wooden||3|cutting|
