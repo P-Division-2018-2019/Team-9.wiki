@@ -9,10 +9,12 @@
 |2|Sheets|Acrylic||4|Cutting|
 |3|Nuts & Bolts|iron||12|---|
 
-# Subsystem 2:- 
+# Subsystem 2:- Base
 ## 3D Model:-
 
 ## Bill of material:-
 
 |Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|
+|1|plank|wooden||3|cutting|
+|2|Nuts & Bolts|iron|||---|
