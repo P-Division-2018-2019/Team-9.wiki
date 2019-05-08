@@ -14,6 +14,13 @@
 |Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|
 |1|Pipes|Aluminium||2|Cutting|
-|2|Sheets|Acrylic||4|Cutting|
-|3|Nuts & Bolts|iron||20|---|
+|2|Sheets|Acrylic||6|Cutting|
+|3|Nuts & Bolts|iron||28|---|
 |4|plank|wooden||3|cutting|
+|5|DC motor|---|100 rpm|2|---|
+|6|Adapter|---|12 V|1|---|
+|7|Driver|---|L298|1|---|
+|8|Breadboard|---|---|1|---|
+|9|arduino|---|Mega 2560|1|---|
+|10|L clamps|metal|1/2 '||----|
+|11|L clamps|metal|1 '||----|
