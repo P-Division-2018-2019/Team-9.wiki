@@ -17,4 +17,13 @@
 |Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
 |-----|---------|---------------------------------------|----------------------|-----------------|-------------------|
 |1|plank|wooden||3|cutting|
-|2|Nuts & Bolts|iron|||---|
+|2|Nails|iron||8|---|
+
+# Subsystem 3:- 
+## 3D Model:-
+
+## Bill of material:-
+
+|Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
+|-----|---------|---------------------------------------|----------------------|-----------------|-------------------|
+
