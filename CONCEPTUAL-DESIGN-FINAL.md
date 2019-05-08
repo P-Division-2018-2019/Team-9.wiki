@@ -13,8 +13,8 @@
 |user selection|
 
 # MORPHOLOGICAL CHART
-|Functions|Means 1|Means 2|Means 3|Means 4|Means 5|
-|---------|-------|-------|-------|-------|-------|
+|Functions|Means 1|Means 2|Means 3|Means 4|
+|---------|-------|-------|-------|-------|
 |Movement of arms|Stepper Motor|DC Motor|Servo Motor|
 |Gripping of arms|End effector gripper|Screw|Spring|Clamp|
 |User selection|Keypad|Screen touch|Bluetooth app|
